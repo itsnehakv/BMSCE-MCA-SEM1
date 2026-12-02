@@ -1,3 +1,5 @@
+# 4. iv. To find the number of words in a string
+
 string = input("Enter a sentence: ")
 
 print(string.split())
