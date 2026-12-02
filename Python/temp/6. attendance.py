@@ -1,3 +1,8 @@
+'''
+6. A student is considered non eligible for the exam if his attendance percentage is below 85. Write a program to find the non-eligible student Roll Number and No. of Days absent by using a dictionary 
+(Accept the dictionary from the user that suits the requirement).
+'''
+
 total_days=int(input("Enter no. of total working days so far:"))
 no_students=int(input("Enter total no. of students:"))
 
