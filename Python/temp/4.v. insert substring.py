@@ -1,3 +1,5 @@
+# 4. v. To insert a sub-string in a string a particular position.
+
 try:
     string = input("Enter a string: ")
     sub = input("Enter the substring to insert: ")
