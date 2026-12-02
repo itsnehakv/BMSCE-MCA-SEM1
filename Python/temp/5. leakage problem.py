@@ -1,3 +1,8 @@
+'''
+5. Write a program to find the amount of water left in the tank after d days of leakage. There is a leak in the tank causing loss of water at the rate of r ml/sec, 
+The capacity of the tank is to be taken as an input from the user (unit for capacity is liter). 
+'''
+
 capacity = float(input("Enter tank capacity in litres: "))
 r = float(input("Enter rate of leakage in ml/sec: "))
 d = int(input("Enter number of days of leakage: "))
