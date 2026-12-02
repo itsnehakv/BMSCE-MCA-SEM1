@@ -1,7 +1,8 @@
 '''
 4. 
 i. To check whether the given string is palindrome or not using built-in string manipulation methods
-iii. Rewrite program i) with exception handling'''
+iii. Rewrite program i) with exception handling
+'''
 
 try:
     string = input("Enter a string: ")
