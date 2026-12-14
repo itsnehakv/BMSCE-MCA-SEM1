@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Type Conversion</title>
+  </head>
+  <body>
+    <h2>Type Conversion</h2>
+
+    <script>
+      let a = "10";
+      let b = "20";
+
+      document.write("Before Conversion: " + (a + b) + "<br>");
+
+      let x = Number(a);
+      let y = Number(b);
+
+      document.write("After Conversion: " + (x + y) + "<br>");
+
+      let num = 100;
+      let str = String(num);
+
+      document.write("Number to String: " + str + "<br>");
+
+      let abc = "25.75";
+
+      document.write("Using Number: " + Number(abc) + "<br>");
+      document.write("Using parseInt: " + parseInt(abc) + "<br>");
+      document.write("Using parseFloat: " + parseFloat(abc));
+    </script>
+  </body>
+</html>

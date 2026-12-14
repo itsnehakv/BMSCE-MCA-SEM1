@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Variable Scope</title>
+  </head>
+  <body>
+    <h2>Variable Scope in JavaScript</h2>
+
+    <script>
+      var a = 10;
+      let b = 20;
+      const c = 30;
+
+      {
+        var x = 100;
+        let y = 200;
+        const z = 300;
+
+        document.write("Inside Block:<br>");
+        document.write("var x = " + x + "<br>");
+        document.write("let y = " + y + "<br>");
+        document.write("const z = " + z + "<br><br>");
+      }
+
+      document.write("Outside Block:<br>");
+      document.write("var x = " + x + "<br>");
+
+      document.write("let y = " + y + "<br>");
+      document.write("const z = " + z + "<br>");
+    </script>
+  </body>
+</html>
