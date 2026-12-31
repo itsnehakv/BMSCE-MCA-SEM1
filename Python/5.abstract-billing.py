@@ -11,7 +11,7 @@ class Vehicle(ABC):
         self.days=days
 
     @abstractmethod
-    def  rent_cost(self):
+    def rent_cost(self):
         pass
 
     @staticmethod 
@@ -27,6 +27,9 @@ class Car(Vehicle):
 
 model=input("Enter car model:")
 days=int(input("Enter number of rental days:"))
-carobj=Car(model,days)
+if Vehicle.is_valid_days(days):
+    carobj=Car(model,days)
+    carobj.show()
+else:
+    print( 'Invalid rental days.')
 
-carobj.show()
